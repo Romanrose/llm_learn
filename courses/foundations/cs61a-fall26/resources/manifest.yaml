@@ -656,4 +656,16 @@ resources:
     source: https://cs61a.org/fa26/
     status: linked
     local: null
-resourceUpdatedAt: 2026-11-24
+  - label: SQL Aggregation (due Wed 12/2)
+    url: https://cs61a.org/fa26/labs/lab11/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: Gleam Review and Project 4 Extension Sharing
+    url: https://cs61a.org/fa26/discussions/disc12/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+resourceUpdatedAt: 2026-11-30
