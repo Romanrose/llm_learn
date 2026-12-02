@@ -71,7 +71,7 @@ schedule:
     - title: Final Report & Final System Demo
       date: 2026-12-07–2026-12-11
       time: TBA
-  resourceUpdatedAt: 2026-11-21
+  resourceUpdatedAt: 2026-12-03
   unitCount: 19
 assignments:
   - id: hw1
@@ -854,11 +854,15 @@ items:
     title: Proactive Agents
     subtitle: 从响应请求到主动协助，讨论用户模型、隐私与信任。
     module: Engineering AI Agents
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程日程
         url: https://cs329z.stanford.edu/index.html#schedule
-    resources: []
+    resources:
+      - label: Slides
+        url: https://web.stanford.edu/class/cs329z/slides/lecture18.pdf
+        type: slides
+        note: 官方课程页面新增资料；来源：https://cs329z.stanford.edu/；核对：2026-12-03。
     readings:
       - label: Shaikh et al. "Creating General User Models from Computer Use." UIST (2025).
         url: https://arxiv.org/abs/2505.10831
@@ -903,7 +907,7 @@ items:
     title: Frontiers & Open Problems
     subtitle: 多模态、网页、计算机使用与科研 Agent，讨论长时程运行、可观测性和可靠性。
     module: Open Problems & Final Demos
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程日程
         url: https://cs329z.stanford.edu/index.html#schedule

@@ -160,4 +160,10 @@ resources:
     source: https://hanlab.mit.edu/courses/2026-fall-65940
     status: linked
     local: null
-resourceUpdatedAt: 2026-11-18
+  - label: "[Slides]"
+    url: https://www.dropbox.com/scl/fi/kggo02wtdroilwaxupjdh/Lec20-Distributed-Training-II.pdf?rlkey=vroi2ibfjq7l379oo7bdg5hds&st=lmadqf2u&dl=0
+    type: docs
+    source: https://hanlab.mit.edu/courses/2026-fall-65940
+    status: linked
+    local: null
+resourceUpdatedAt: 2026-12-03
