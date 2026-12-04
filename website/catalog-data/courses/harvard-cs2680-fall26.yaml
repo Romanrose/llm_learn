@@ -92,7 +92,7 @@ schedule:
     - date: 2026-12-07
       title: Final project poster and demo
   unitCount: 23
-  resourceUpdatedAt: 2026-11-15
+  resourceUpdatedAt: 2026-12-04
 learningModules:
   - id: references
     title: 00 · 课程参考资料
@@ -593,12 +593,36 @@ items:
     date: 2026-11-16
     title: "Efficient LLM serving: KV-cache optimization and model architectures"
     subtitle: 按 Fall 2026 官方日程整理；未来单元保留预告，A4/A5 题目尚未公开。
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://cs2680.com/
     resources: []
-    readings: []
+    readings:
+      - label: MQA
+        url: https://arxiv.org/abs/1911.02150
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: GQA
+        url: https://arxiv.org/abs/2305.13245
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: MLA
+        url: https://arxiv.org/abs/2405.04434
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: NSA
+        url: https://arxiv.org/abs/2502.11089
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: Mamba
+        url: https://arxiv.org/abs/2312.00752
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: more reading →
+        url: https://cs2680.com/readings/nov-16.html
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
     outputs: []
   - id: lecture-20
     order: 20
@@ -635,12 +659,44 @@ items:
     date: 2026-11-30
     title: "Efficient agentic systems: others"
     subtitle: 按 Fall 2026 官方日程整理；未来单元保留预告，A4/A5 题目尚未公开。
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://cs2680.com/
-    resources: []
-    readings: []
+    resources:
+      - label: "[slide]"
+        url: https://cs2680.com/slides/13_llm_serving_quantization.pdf
+        type: slides
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+    readings:
+      - label: FP8 formats
+        url: https://arxiv.org/abs/2209.05433
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: INT vs FP
+        url: https://arxiv.org/abs/2510.25602
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: LLM.int8()
+        url: https://arxiv.org/abs/2208.07339
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: GPTQ
+        url: https://arxiv.org/abs/2210.17323
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: AWQ
+        url: https://arxiv.org/abs/2306.00978
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: KIVI
+        url: https://arxiv.org/abs/2402.02750
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: more reading →
+        url: https://cs2680.com/readings/nov-30.html
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
     outputs: []
   - id: lecture-23
     order: 23
@@ -649,10 +705,46 @@ items:
     date: 2026-12-02
     title: Student sharing IV
     subtitle: 按 Fall 2026 官方日程整理；未来单元保留预告，A4/A5 题目尚未公开。
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://cs2680.com/
-    resources: []
-    readings: []
+    resources:
+      - label: "[slide]"
+        url: https://cs2680.com/slides/14_agent_serving.pdf
+        type: slides
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+    readings:
+      - label: Preble
+        url: https://arxiv.org/abs/2407.00023
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: LMetric
+        url: https://www.usenix.org/conference/osdi26/presentation/zhang-dingyan
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: SMetric
+        url: https://arxiv.org/abs/2607.08565
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: FreeInference Agentic Dataset
+        url: https://trace.agentic-system.org/
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: Parrot
+        url: https://www.usenix.org/conference/osdi24/presentation/lin-chaofan
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: Agentix
+        url: https://www.usenix.org/conference/nsdi26/presentation/luo
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: When Fancy Eviction Fails
+        url: https://arxiv.org/abs/2609.28870
+        type: paper
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
+      - label: more reading →
+        url: https://cs2680.com/readings/dec-02.html
+        type: docs
+        note: 官方课程页面新增资料；来源：https://cs2680.com/；核对：2026-12-04。
     outputs: []

@@ -340,4 +340,142 @@ resources:
     source: https://cs2680.com/
     status: linked
     local: null
-resourceUpdatedAt: 2026-11-15
+  - label: MQA
+    url: https://arxiv.org/abs/1911.02150
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: GQA
+    url: https://arxiv.org/abs/2305.13245
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: MLA
+    url: https://arxiv.org/abs/2405.04434
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: NSA
+    url: https://arxiv.org/abs/2502.11089
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: Mamba
+    url: https://arxiv.org/abs/2312.00752
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: more reading →
+    url: https://cs2680.com/readings/nov-16.html
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: "[slide]"
+    url: https://cs2680.com/slides/13_llm_serving_quantization.pdf
+    type: slides
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: FP8 formats
+    url: https://arxiv.org/abs/2209.05433
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: INT vs FP
+    url: https://arxiv.org/abs/2510.25602
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: LLM.int8()
+    url: https://arxiv.org/abs/2208.07339
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: GPTQ
+    url: https://arxiv.org/abs/2210.17323
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: AWQ
+    url: https://arxiv.org/abs/2306.00978
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: KIVI
+    url: https://arxiv.org/abs/2402.02750
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: more reading →
+    url: https://cs2680.com/readings/nov-30.html
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: "[slide]"
+    url: https://cs2680.com/slides/14_agent_serving.pdf
+    type: slides
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: Preble
+    url: https://arxiv.org/abs/2407.00023
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: LMetric
+    url: https://www.usenix.org/conference/osdi26/presentation/zhang-dingyan
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: SMetric
+    url: https://arxiv.org/abs/2607.08565
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: FreeInference Agentic Dataset
+    url: https://trace.agentic-system.org/
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: Parrot
+    url: https://www.usenix.org/conference/osdi24/presentation/lin-chaofan
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: Agentix
+    url: https://www.usenix.org/conference/nsdi26/presentation/luo
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: When Fancy Eviction Fails
+    url: https://arxiv.org/abs/2609.28870
+    type: paper
+    source: https://cs2680.com/
+    status: linked
+    local: null
+  - label: more reading →
+    url: https://cs2680.com/readings/dec-02.html
+    type: docs
+    source: https://cs2680.com/
+    status: linked
+    local: null
+resourceUpdatedAt: 2026-12-04

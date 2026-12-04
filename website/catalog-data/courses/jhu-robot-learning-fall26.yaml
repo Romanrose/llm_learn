@@ -33,7 +33,7 @@ schedule:
     - date: 2026-11-26
       title: No class
   unitCount: 13
-  resourceUpdatedAt: 2026-11-06
+  resourceUpdatedAt: 2026-12-04
 learningModules:
   - id: references
     title: 00 · 课程参考资料
@@ -350,7 +350,7 @@ items:
     date: 2026-11-12
     title: Assignment 2 in-class demos — single-task policies
     subtitle: Demonstrate learned single-task policies; discuss task success, failure cases, and lessons from data collection, training, and deployment.
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://hands-on-robot-learning.github.io/
@@ -368,7 +368,7 @@ items:
     date: 2026-11-19
     title: Coding agents as policies
     subtitle: Code as Policies and variants such as CaP-X; ENPIRE and related systems.
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://hands-on-robot-learning.github.io/
@@ -386,11 +386,15 @@ items:
     date: 2026-12-03
     title: World models and policy learning
     subtitle: Learned dynamics and world models in robotics; action-centric versus goal-centric frameworks; policy learning, planning, prediction, and action extraction; reward and value models; and evaluation.
-    status: scheduled
+    status: resources-approved
     official:
       - label: 官方课程表
         url: https://hands-on-robot-learning.github.io/
-    resources: []
+    resources:
+      - label: Lecture 09 — World Models and World Action Models
+        url: https://hands-on-robot-learning.github.io/slides/lecture-09-world-models-and-world-action-models.pdf
+        type: code
+        note: 官方课程页面新增资料；来源：https://hands-on-robot-learning.github.io/；核对：2026-12-04。
     readings: []
     outputs: []
   - id: lecture-13
