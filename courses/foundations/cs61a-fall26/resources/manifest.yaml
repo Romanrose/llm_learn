@@ -698,4 +698,100 @@ resources:
     source: https://cs61a.org/fa26/
     status: linked
     local: null
-resourceUpdatedAt: 2026-12-03
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc00/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc01/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc02/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc03/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc04/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc05/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc06/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc07/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc08/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc09/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc11/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Solutions)
+    url: https://cs61a.org/fa26/discussions/sol-disc12/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: Conclusion
+    url: https://cs61a.org/fa26/lectures/40-conclusion/
+    type: slides
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Slides)
+    url: https://cs61a.org/fa26/assets/lec/40-Conclusion.pdf
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: (Examples)
+    url: https://cs61a.org/fa26/assets/lec/40.py
+    type: code
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+  - label: Finale (due Sun 12/13)
+    url: https://cs61a.org/fa26/hw/hw10/
+    type: docs
+    source: https://cs61a.org/fa26/
+    status: linked
+    local: null
+resourceUpdatedAt: 2026-12-05
